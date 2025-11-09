@@ -1,0 +1,7 @@
+C:\Users\falin\OneDrive\Escritorio\T3Funal\ApellidosName\bin\Debug\ApellidosName.exe.config
+C:\Users\falin\OneDrive\Escritorio\T3Funal\ApellidosName\bin\Debug\ApellidosName.exe
+C:\Users\falin\OneDrive\Escritorio\T3Funal\ApellidosName\bin\Debug\ApellidosName.pdb
+C:\Users\falin\OneDrive\Escritorio\T3Funal\ApellidosName\obj\Debug\ApellidosName.csproj.AssemblyReference.cache
+C:\Users\falin\OneDrive\Escritorio\T3Funal\ApellidosName\obj\Debug\ApellidosName.csproj.CoreCompileInputs.cache
+C:\Users\falin\OneDrive\Escritorio\T3Funal\ApellidosName\obj\Debug\ApellidosName.exe
+C:\Users\falin\OneDrive\Escritorio\T3Funal\ApellidosName\obj\Debug\ApellidosName.pdb
