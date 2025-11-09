@@ -1,0 +1,11 @@
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\bin\Debug\Semana12.exe.config
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\bin\Debug\Semana12.exe
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\bin\Debug\Semana12.pdb
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\bin\Debug\Libreria.dll
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\bin\Debug\Libreria.pdb
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\obj\Debug\Semana12.csproj.AssemblyReference.cache
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\obj\Debug\Semana12.csproj.CoreCompileInputs.cache
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\obj\Debug\Semana12.csproj.Up2Date
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\obj\Debug\Semana12.exe
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\obj\Debug\Semana12.pdb
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Semana12\obj\Debug\Semana12.exe.config

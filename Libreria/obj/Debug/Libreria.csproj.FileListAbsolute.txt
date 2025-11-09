@@ -1,0 +1,6 @@
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Libreria\bin\Debug\Libreria.dll
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Libreria\bin\Debug\Libreria.pdb
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Libreria\obj\Debug\Libreria.csproj.AssemblyReference.cache
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Libreria\obj\Debug\Libreria.csproj.CoreCompileInputs.cache
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Libreria\obj\Debug\Libreria.dll
+C:\Users\falin\OneDrive\Escritorio\T3Funal\Libreria\obj\Debug\Libreria.pdb
